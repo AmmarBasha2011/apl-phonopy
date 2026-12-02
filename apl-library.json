@@ -1,0 +1,18 @@
+{
+  "name": "phonopy",
+  "version": "1.0.0",
+  "title": "مكتبة phonopy للغة APL",
+  "description": "حسابات الفونونات. كلمات عربية للغة APL تلف حزمة phonopy.",
+  "entry": "phonopy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "phonopy"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "phonopy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-phonopy"
+}
