@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة phonopy للغة APL
 
 حسابات الفونونات. كلمات عربية للغة APL تلف حزمة Python الحقيقية `phonopy`.
